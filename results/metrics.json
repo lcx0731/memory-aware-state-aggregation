@@ -1,0 +1,849 @@
+{
+  "data": "Deterministically constructed rational transition matrices; no external dataset or fitted chain",
+  "memory_example": {
+    "projection": {
+      "stationary": [
+        "40/53",
+        "5/53",
+        "8/53"
+      ],
+      "block_stationary": [
+        "45/53",
+        "8/53"
+      ],
+      "rows": [
+        [
+          "37/45",
+          "8/45"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "forecasts": {
+      "A": {
+        "probability": "45/53",
+        "posterior": [
+          "8/9",
+          "1/9",
+          "0"
+        ],
+        "next_blocks": [
+          "37/45",
+          "8/45"
+        ]
+      },
+      "AA": {
+        "probability": "37/53",
+        "posterior": [
+          "36/37",
+          "1/37",
+          "0"
+        ],
+        "next_blocks": [
+          "163/185",
+          "22/185"
+        ]
+      },
+      "BA": {
+        "probability": "8/53",
+        "posterior": [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        "next_blocks": [
+          "11/20",
+          "9/20"
+        ]
+      }
+    },
+    "path_distances": [
+      {
+        "symbols": 1,
+        "tv": "0"
+      },
+      {
+        "symbols": 2,
+        "tv": "0"
+      },
+      {
+        "symbols": 3,
+        "tv": "196/2385"
+      },
+      {
+        "symbols": 4,
+        "tv": "17297/107325"
+      },
+      {
+        "symbols": 5,
+        "tv": "197764/965925"
+      },
+      {
+        "symbols": 6,
+        "tv": "41621041/173866500"
+      },
+      {
+        "symbols": 7,
+        "tv": "20875461229/78239925000"
+      },
+      {
+        "symbols": 8,
+        "tv": "251305730179/880199156250"
+      }
+    ],
+    "consecutive_A": [
+      {
+        "transitions": 0,
+        "true_conditional_probability": "1",
+        "projected_probability": "1"
+      },
+      {
+        "transitions": 1,
+        "true_conditional_probability": "37/45",
+        "projected_probability": "37/45"
+      },
+      {
+        "transitions": 2,
+        "true_conditional_probability": "163/225",
+        "projected_probability": "1369/2025"
+      },
+      {
+        "transitions": 3,
+        "true_conditional_probability": "146/225",
+        "projected_probability": "50653/91125"
+      },
+      {
+        "transitions": 4,
+        "true_conditional_probability": "6563/11250",
+        "projected_probability": "1874161/4100625"
+      },
+      {
+        "transitions": 5,
+        "true_conditional_probability": "59053/112500",
+        "projected_probability": "69343957/184528125"
+      },
+      {
+        "transitions": 6,
+        "true_conditional_probability": "531449/1125000",
+        "projected_probability": "2565726409/8303765625"
+      },
+      {
+        "transitions": 7,
+        "true_conditional_probability": "956597/2250000",
+        "projected_probability": "94931877133/373669453125"
+      },
+      {
+        "transitions": 8,
+        "true_conditional_probability": "43046753/112500000",
+        "projected_probability": "3512479453921/16815125390625"
+      },
+      {
+        "transitions": 9,
+        "true_conditional_probability": "387420553/1125000000",
+        "projected_probability": "129961739795077/756680642578125"
+      },
+      {
+        "transitions": 10,
+        "true_conditional_probability": "3486784529/11250000000",
+        "projected_probability": "4808584372417849/34050628916015625"
+      },
+      {
+        "transitions": 11,
+        "true_conditional_probability": "6276211973/22500000000",
+        "projected_probability": "177917621779460413/1532278301220703125"
+      },
+      {
+        "transitions": 12,
+        "true_conditional_probability": "282429536993/1125000000000",
+        "projected_probability": "6582952005840035281/68952523554931640625"
+      },
+      {
+        "transitions": 13,
+        "true_conditional_probability": "2541865829353/11250000000000",
+        "projected_probability": "243569224216081305397/3102863559971923828125"
+      },
+      {
+        "transitions": 14,
+        "true_conditional_probability": "22876792457009/112500000000000",
+        "projected_probability": "9012061295995008299689/139628860198736572265625"
+      },
+      {
+        "transitions": 15,
+        "true_conditional_probability": "41178226419749/225000000000000",
+        "projected_probability": "333446267951815307088493/6283298708943145751953125"
+      },
+      {
+        "transitions": 16,
+        "true_conditional_probability": "1853020188860033/11250000000000000",
+        "projected_probability": "12337511914217166362274241/282748441902441558837890625"
+      },
+      {
+        "transitions": 17,
+        "true_conditional_probability": "16677181699682953/112500000000000000",
+        "projected_probability": "456487940826035155404146917/12723679885609870147705078125"
+      },
+      {
+        "transitions": 18,
+        "true_conditional_probability": "150094635297031889/1125000000000000000",
+        "projected_probability": "16890053810563300749953435929/572565594852444156646728515625"
+      },
+      {
+        "transitions": 19,
+        "true_conditional_probability": "10806813741384461/90000000000000000",
+        "projected_probability": "624931990990842127748277129373/25765451768359987049102783203125"
+      },
+      {
+        "transitions": 20,
+        "true_conditional_probability": "12157665459057059873/112500000000000000000",
+        "projected_probability": "23122483666661158726686253786801/1159445329576199417209625244140625"
+      },
+      {
+        "transitions": 21,
+        "true_conditional_probability": "109418989131512621353/1125000000000000000000",
+        "projected_probability": "855531895666462872887391390111637/52175039830928973774433135986328125"
+      },
+      {
+        "transitions": 22,
+        "true_conditional_probability": "984770902183611757169/11250000000000000000000",
+        "projected_probability": "31654680139659126296833481434130569/2347876792391803819849491119384765625"
+      },
+      {
+        "transitions": 23,
+        "true_conditional_probability": "1772587623930500428901/22500000000000000000000",
+        "projected_probability": "1171223165167387672982838813062831053/105654455657631171893227100372314453125"
+      },
+      {
+        "transitions": 24,
+        "true_conditional_probability": "79766443076872511960513/1125000000000000000000000",
+        "projected_probability": "43335257111193343900365036083324748961/4754450504593402735195219516754150390625"
+      },
+      {
+        "transitions": 25,
+        "true_conditional_probability": "717897987691852592964553/11250000000000000000000000",
+        "projected_probability": "1603404513114153724313506335083015711557/213950272706703123083784878253936767578125"
+      },
+      {
+        "transitions": 26,
+        "true_conditional_probability": "6461081889226673307320849/112500000000000000000000000",
+        "projected_probability": "59325966985223687799599734398071581327609/9627762271801640538770319521427154541015625"
+      },
+      {
+        "transitions": 27,
+        "true_conditional_probability": "11629947400608011941433477/225000000000000000000000000",
+        "projected_probability": "2195060778453276448585190172728648509121533/433249302231073824244664378464221954345703125"
+      },
+      {
+        "transitions": 28,
+        "true_conditional_probability": "523347633027360537247065953/11250000000000000000000000000",
+        "projected_probability": "81217248802771228597652036390959994837496721/19496218600398322091009897030889987945556640625"
+      },
+      {
+        "transitions": 29,
+        "true_conditional_probability": "4710128697246244834988712553/112500000000000000000000000000",
+        "projected_probability": "3005038205702535458113125346465519808987378677/877329837017924494095445366390049457550048828125"
+      },
+      {
+        "transitions": 30,
+        "true_conditional_probability": "42391158275216203514428650929/1125000000000000000000000000000",
+        "projected_probability": "111186413610993811950185637819224232932533011049/39479842665806602234295041487552225589752197265625"
+      }
+    ]
+  },
+  "weak_example": {
+    "projection": {
+      "stationary": [
+        "5/19",
+        "5/19",
+        "9/19"
+      ],
+      "block_stationary": [
+        "10/19",
+        "9/19"
+      ],
+      "rows": [
+        [
+          "11/20",
+          "9/20"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    "path_distances": [
+      {
+        "symbols": 1,
+        "tv": "0"
+      },
+      {
+        "symbols": 2,
+        "tv": "0"
+      },
+      {
+        "symbols": 3,
+        "tv": "0"
+      },
+      {
+        "symbols": 4,
+        "tv": "0"
+      },
+      {
+        "symbols": 5,
+        "tv": "0"
+      },
+      {
+        "symbols": 6,
+        "tv": "0"
+      },
+      {
+        "symbols": 7,
+        "tv": "0"
+      }
+    ]
+  },
+  "refinement_cases": [
+    {
+      "name": "memory",
+      "matrix": [
+        [
+          "9/10",
+          "0",
+          "1/10"
+        ],
+        [
+          "0",
+          "1/5",
+          "4/5"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "audit": {
+        "partition": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "strongly_lumpable": false,
+        "max_row_tv": "7/10",
+        "witness": {
+          "left_state": 0,
+          "right_state": 1,
+          "left_block_probabilities": [
+            "9/10",
+            "1/10"
+          ],
+          "right_block_probabilities": [
+            "1/5",
+            "4/5"
+          ]
+        },
+        "quotient": null
+      },
+      "refinement": {
+        "partition": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "history": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "quotient": [
+          [
+            "9/10",
+            "0",
+            "1/10"
+          ],
+          [
+            "0",
+            "1/5",
+            "4/5"
+          ],
+          [
+            "1/2",
+            "1/2",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "strong",
+      "matrix": [
+        [
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/8"
+        ],
+        [
+          "1/8",
+          "5/8",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/8",
+          "1/8",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0",
+          "5/8",
+          "1/8"
+        ]
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "audit": {
+        "partition": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "strongly_lumpable": true,
+        "max_row_tv": "0",
+        "witness": null,
+        "quotient": [
+          [
+            "3/4",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "3/4"
+          ]
+        ]
+      },
+      "refinement": {
+        "partition": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "history": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "quotient": [
+          [
+            "3/4",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "3/4"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cascade",
+      "matrix": [
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "audit": {
+        "partition": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "strongly_lumpable": false,
+        "max_row_tv": "1",
+        "witness": {
+          "left_state": 2,
+          "right_state": 3,
+          "left_block_probabilities": [
+            "0",
+            "0",
+            "1"
+          ],
+          "right_block_probabilities": [
+            "0",
+            "1",
+            "0"
+          ]
+        },
+        "quotient": null
+      },
+      "refinement": {
+        "partition": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "history": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ]
+        ],
+        "quotient": [
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "weak",
+      "matrix": [
+        [
+          "9/20",
+          "9/20",
+          "1/10"
+        ],
+        [
+          "1/10",
+          "1/10",
+          "4/5"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "1/2"
+        ]
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "audit": {
+        "partition": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "strongly_lumpable": false,
+        "max_row_tv": "7/10",
+        "witness": {
+          "left_state": 0,
+          "right_state": 1,
+          "left_block_probabilities": [
+            "9/10",
+            "1/10"
+          ],
+          "right_block_probabilities": [
+            "1/5",
+            "4/5"
+          ]
+        },
+        "quotient": null
+      },
+      "refinement": {
+        "partition": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "history": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "quotient": [
+          [
+            "9/20",
+            "9/20",
+            "1/10"
+          ],
+          [
+            "1/10",
+            "1/10",
+            "4/5"
+          ],
+          [
+            "1/4",
+            "1/4",
+            "1/2"
+          ]
+        ]
+      }
+    }
+  ],
+  "perturbations": [
+    {
+      "epsilon": "0",
+      "row_tv_defect": "0",
+      "refined_blocks": 2,
+      "six_symbol_stationary_path_tv": "0"
+    },
+    {
+      "epsilon": "1/128",
+      "row_tv_defect": "1/128",
+      "refined_blocks": 4,
+      "six_symbol_stationary_path_tv": "87511368121545595719/63838528091885550960640"
+    },
+    {
+      "epsilon": "1/32",
+      "row_tv_defect": "1/32",
+      "refined_blocks": 4,
+      "six_symbol_stationary_path_tv": "21272976177019521/3754569625600000000"
+    },
+    {
+      "epsilon": "1/8",
+      "row_tv_defect": "1/8",
+      "refined_blocks": 4,
+      "six_symbol_stationary_path_tv": "20201459330733/784265780592640"
+    }
+  ],
+  "summary": {
+    "hidden_path_distribution_comparisons": 23,
+    "refinement_solution_comparisons": 8,
+    "exhaustive_partition_candidates": 137,
+    "consecutive_run_closed_form_checks": 31,
+    "memory_three_symbol_tv": "196/2385",
+    "memory_eight_symbol_tv": "251305730179/880199156250",
+    "cascade_block_counts": [
+      3,
+      4,
+      5
+    ]
+  }
+}
